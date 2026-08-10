@@ -1,0 +1,16 @@
+{
+  "name": "ebay-account-deletion-endpoint",
+  "version": "1.0.0",
+  "description": "eBay marketplace account deletion/closure notification endpoint",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "vercel dev",
+    "token": "node scripts/generate-token.js",
+    "check": "node scripts/check-endpoint.js",
+    "test": "node scripts/smoke-test.js"
+  }
+}

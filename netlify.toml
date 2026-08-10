@@ -1,0 +1,8 @@
+[build]
+  functions = "netlify/functions"
+
+# Keeps the endpoint URL identical across Vercel and Netlify deploys.
+[[redirects]]
+  from = "/api/ebay-notifications"
+  to = "/.netlify/functions/ebay-notifications"
+  status = 200
